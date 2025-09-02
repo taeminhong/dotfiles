@@ -70,3 +70,5 @@ if [ -f ~/.nix-profile/etc/profile.d/nix.sh ]; then
 fi
 
 bindkey -M emacs "^[/" redo
+
+command -v direnv >/dev/null 2>&1 && eval "$(direnv hook zsh)"
