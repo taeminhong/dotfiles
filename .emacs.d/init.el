@@ -530,6 +530,14 @@ With a prefix argument DRY-RUN, only show it."
   :config
   (add-hook 'glsl-mode-hook (lambda () (c-set-style "stroustrup"))))
 
+(use-package markdown-mode
+  :config
+  (add-hook
+   'markdown-mode-hook
+   (lambda ()
+     (setq-local paragraph-start (default-value 'paragraph-start))
+     (setq-local paragraph-separate (default-value 'paragraph-separate)))))
+
 (use-package sql-mode
   :init
   (setq sql-mysql-login-params '(server port user password database))
