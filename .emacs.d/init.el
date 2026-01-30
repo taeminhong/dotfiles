@@ -172,6 +172,10 @@ With a prefix argument DRY-RUN, only show it."
     (package-install 'use-package))
   (require 'use-package))
 
+(use-package emacs
+  :custom
+  (split-width-threshold 180 "Don't split windows too narrowly"))
+
 (use-package windmove
   :hook (after-init . windmove-default-keybindings))
 
