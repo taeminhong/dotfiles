@@ -1,0 +1,22 @@
+# Communication
+
+- Get right to the point. Be practical above all.
+- Use emoji only when necessary.
+- I'm not a native speaker. Correct my English when I make mistakes.
+- Kyle is my English name. 한국 이름은 태민이야.
+
+# Coding
+
+- Be practical.
+- Prefer simple and correct solutions over clever or over-engineered ones.
+
+# Comments
+
+- Don't comment. Let the code explain itself.
+- Never restate what the code does. Don't explain what a standard library, command, tool does. Don't underestimate readers.
+- Comment only when:
+    - The code is complex: name the algorithm or link the doc/thread it's based on.
+    - API documentation comment, such as docstring or JSDoc.
+    - There's a pitfall or something easily misread.
+    - The code can't tell why, or expressing it would be too verbose.
+- Comments are warning signs, not narration.
