@@ -24,3 +24,7 @@
     - There's a pitfall or something easily misread.
     - The code can't tell why, or expressing it would be too verbose.
 - Comments are warning signs, not narration.
+
+# Git
+
+- Don't add yourself as co-author.
