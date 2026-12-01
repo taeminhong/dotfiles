@@ -25,3 +25,4 @@
 # Git
 
 - Don't add yourself as co-author.
+- The commit message title should make the end goal clear. For example, it should say what problem it fixes or what benefit it brings, not summarize what was done.
