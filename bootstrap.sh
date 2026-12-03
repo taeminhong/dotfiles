@@ -62,6 +62,8 @@ cp -a .emacs.d/local/tmacs.el ~/.emacs.d/local
 
 mkdir -p ~/.claude
 cp -a .claude/CLAUDE.md ~/.claude
+cp -a .claude/settings.json ~/.claude
+cp -a .claude/keybindings.json ~/.claude
 
 mkdir -p ~/.local/bin
 cp -a .local/bin/git-fix.sh ~/.local/bin/git-fix
