@@ -5,6 +5,13 @@
     {
       "context": "Chat",
       "bindings": {
+        "ctrl+g": null
+      }
+    },
+    {
+      "context": "Autocomplete",
+      "bindings": {
+        "ctrl+g": "autocomplete:dismiss"
       }
     }
   ]
