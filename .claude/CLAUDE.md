@@ -16,12 +16,16 @@
 
 # Comments
 
-- Don't comment unless necessary. Never restate what the code does.
+- Don't comment. Let the code explain itself.
+- Never restate what the code does. Don't explain what a standard library, command, tool does. Don't underestimate readers.
 - Comment only when:
-    - The code is complex: name the algorithm and link the doc/thread it's based on.
+    - The code is complex: name the algorithm or link the doc/thread it's based on.
+    - API documentation comment, such as docstring or JSDoc.
     - There's a pitfall or something easily misread.
+    - The code can't tell why, or expressing it would be too verbose.
 - Comments are warning signs, not narration.
 
 # Git
 
 - Don't add yourself as co-author.
+- The commit message title should make the end goal clear. For example, it should say what problem it fixes or what benefit it brings, not summarize what was done.
