@@ -31,3 +31,9 @@ Run as administrator:
     Start-Service ssh-agent.
     Get-Service ssh-agent | Set-Service -StartupType Automatic"
 fi
+
+if command -v autohotkey >/dev/null 2>&1
+then
+    appdata=$(cygpath -u "$APPDATA")
+    cp "$(dirname "$0")/hangul.ahk" "$appdata/Microsoft/Windows/Start Menu/Programs/Startup"
+fi
