@@ -356,7 +356,7 @@ With a prefix argument DRY-RUN, only show it."
   (setq js2-missing-semi-one-line-override t)
   (setq js2-strict-missing-semi-warning nil)
   (setq js2-basic-offset 4)
-  :mode "\\.js\\'")
+  :mode "\\.m?js\\'")
 
 (use-package json-mode
   :defer t
