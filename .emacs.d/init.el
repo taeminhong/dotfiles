@@ -30,6 +30,17 @@
   (interactive)
   (select-window (split-window-right)))
 
+(defun copy-buffer-file-name (&optional dry-run)
+  "Copy the file name of the current buffer to the kill ring.
+With a prefix argument DRY-RUN, only show it."
+  (interactive "P")
+  (if buffer-file-name
+      (progn (unless dry-run (kill-new buffer-file-name))
+             (message "%s" buffer-file-name))
+    (user-error "Not visiting a file")))
+
+(defalias 'copy-buffer-filename 'copy-buffer-file-name)
+
 (setq-default indent-tabs-mode nil)
 (setq-default fill-column 80)
 (setq frame-background-mode 'dark)
