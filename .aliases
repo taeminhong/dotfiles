@@ -25,3 +25,6 @@ then
         fi
     }
 fi
+
+# Aliases for common typos
+alias gti=git
