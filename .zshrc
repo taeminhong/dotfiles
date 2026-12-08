@@ -20,17 +20,21 @@ copy-region-as-kill-deactivate-mark() {
     zle set-mark-command -n -1
 }
 
+autoload -Uz compinit && compinit -i
+
 if [[ $options[zle] = on ]]; then
     # Don't let the terminal hijack C-s, C-q, and C-w keys
     stty -ixon werase undef
     zle -N copy-region-as-kill-deactivate-mark
-    bindkey "^w" kill-region
-    bindkey "^[w" copy-region-as-kill-deactivate-mark
-    bindkey "^u" backward-kill-line
+    bindkey -M emacs "^w"  kill-region
+    bindkey -M emacs "^[w" copy-region-as-kill-deactivate-mark
+    bindkey -M emacs "^u"  backward-kill-line
+    bindkey -M emacs "^[/" redo
     if [ -f ~/.fzf.zsh ]; then
         . ~/.fzf.zsh
         . ~/.fzf-keybinding-patch.zsh
     fi
+else
 fi
 
 if [ -e ~/miniconda3/bin/conda ]; then
@@ -56,8 +60,6 @@ if [ -e ~/miniconda3/bin/conda ]; then
     }
 fi
 
-autoload -Uz compinit && compinit -i
-
 . ~/.aliases
 . ~/tmux.sh
 
@@ -68,5 +70,3 @@ fi
 if [ -f ~/.nix-profile/etc/profile.d/nix.sh ]; then
     . ~/.nix-profile/etc/profile.d/nix.sh
 fi
-
-bindkey -M emacs "^[/" redo
