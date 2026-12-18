@@ -28,3 +28,10 @@ Run as administrator:
     Start-Service ssh-agent.
     Get-Service ssh-agent | Set-Service -StartupType Automatic"
 fi
+
+cp -a "$(dirname "$0")/shutdown.sh" ~/.local/bin/shutdown
+cat <<EOF >>~/.aliases
+
+alias reboot='shutdown -r now'
+alias poweroff='shutdown -P now'
+EOF
