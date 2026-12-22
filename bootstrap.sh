@@ -61,6 +61,7 @@ cp -a .emacs.d/local/sublimey.el ~/.emacs.d/local
 cp -a .emacs.d/local/tmacs.el ~/.emacs.d/local
 
 mkdir -p ~/.local/bin
+cp -a .local/bin/translate.sh ~/.local/bin/translate
 cp -a .local/bin/git-fix.sh ~/.local/bin/git-fix
 cp -a .local/bin/sh-setup.sh ~/.local/bin/
 cp -a .local/bin/git-profile.sh ~/.local/bin/git-profile
