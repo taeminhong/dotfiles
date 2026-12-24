@@ -16,6 +16,7 @@
 - Judge what goes into the repository (docs, comments, commit messages) by its value to other readers, not by how hard it was to find out.
 - Before writing a doc, comment or long commit body, ask "what will another person do with this?" If nothing,
 leave it out or keep it in the conversation.
+- No emojis at all in source code.
 
 # Comments
 
