@@ -503,7 +503,7 @@ With a prefix argument DRY-RUN, only show it."
                ("<" . w3m-tab-previous-buffer)
                (">" . w3m-tab-next-buffer)))
   :config
-  (face-spec-set 'w3m-anchor '((t (:foreground "blue" :bold nil :underline nil))))
+  (face-spec-set 'w3m-anchor '((t (:foreground "dodgerblue" :bold nil :underline nil))))
   (face-spec-set 'w3m-arrived-anchor '((t (:foreground "cyan" :bold nil :underline nil))))
   (face-spec-set 'w3m-image '((t (:foreground "green"))))
   (face-spec-set 'w3m-image-anchor '((t (:foreground "green" :background "black" :underline nil))))
