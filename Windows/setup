@@ -37,3 +37,10 @@ then
     appdata=$(cygpath -u "$APPDATA")
     cp "$(dirname "$0")/hangul.ahk" "$appdata/Microsoft/Windows/Start Menu/Programs/Startup"
 fi
+
+cp -a "$(dirname "$0")/shutdown.sh" ~/.local/bin/shutdown
+cat <<EOF >>~/.aliases
+
+alias reboot='shutdown -r now'
+alias poweroff='shutdown -P now'
+EOF
