@@ -71,6 +71,7 @@ cp -a .local/bin/git-fix.sh ~/.local/bin/git-fix
 cp -a .local/bin/sh-setup.sh ~/.local/bin/
 cp -a .local/bin/git-profile.sh ~/.local/bin/git-profile
 cp -a .local/bin/git-lt.sh ~/.local/bin/git-lt
+cp -a .local/bin/git-respawn.sh ~/.local/bin/git-respawn
 cp -a .local/bin/clipcopy.sh ~/.local/bin/clipcopy
 cp -a .local/bin/git-claude-reword.sh ~/.local/bin/git-claude-reword
 cp -a .local/bin/git-kickoff.sh ~/.local/bin/git-kickoff
