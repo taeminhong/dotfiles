@@ -1,4 +1,3 @@
-(require 'misc)
 (require 'diff)
 (require 'etags)
 (require 'man)
@@ -6,8 +5,6 @@
 (require 'subr-x)
 (require 'term)
 (require 'dash)
-(require 'simple)
-(require 'files)
 
 (defmacro taemin-bound-and-true-p (var)
   "Return the value of symbol VAR if it is bound, else nil."

@@ -139,24 +139,17 @@ With a prefix argument DRY-RUN, only show it."
 (setq bookmark-default-file
       (expand-file-name ".emacs-bookmarks" emacs-working-directory))
 
-(require 'desktop)
-(setq desktop-path `(,emacs-working-directory))
-(add-to-list 'desktop-globals-to-save 'compile-command)
-(desktop-save-mode 1)
-
-(require 'dired)
 ;; macOS's ls doesn't support --dired option.
 (setq dired-use-ls-dired (not is-macos))
 (setq dired-listing-switches "-alh")
 (global-set-key (kbd "C-x o d") 'dired-other-window)
-(add-hook 'dired-mode-hook #'dired-hide-details-mode)
-(add-hook 'dired-mode-hook #'auto-revert-mode)
+(add-hook 'dired-mode-hook 'dired-hide-details-mode)
+(add-hook 'dired-mode-hook 'auto-revert-mode)
 
-(require 'compile)
 (setq compilation-scroll-output 'first-error)
 (setq compilation-ask-about-save nil)
 
-(require 'ansi-color)
+(autoload 'ansi-color-apply-on-region "ansi-color")
 (defun colorize-compilation-buffer ()
   (ansi-color-apply-on-region compilation-filter-start (point-max)))
 (add-hook 'compilation-filter-hook 'colorize-compilation-buffer)
@@ -164,6 +157,11 @@ With a prefix argument DRY-RUN, only show it."
 (require 'recentf)
 (setq recentf-save-file
       (expand-file-name ".recentf" emacs-working-directory))
+
+(require 'desktop)
+(setq desktop-path `(,emacs-working-directory))
+(add-to-list 'desktop-globals-to-save 'compile-command)
+(desktop-save-mode 1)
 
 ;; This is only needed once, near the top of the file
 (eval-when-compile
