@@ -69,6 +69,10 @@ cp -a .local/bin/git-lt.sh ~/.local/bin/git-lt
 cp -a .local/bin/clipcopy.sh ~/.local/bin/clipcopy
 cp -a .local/bin/git-claude-reword.sh ~/.local/bin/git-claude-reword
 cp -a .local/bin/git-kickoff.sh ~/.local/bin/git-kickoff
+cp -a .local/bin/aws-region.sh ~/.local/bin/aws-region
+
+mkdir -p ~/.aws/cli
+cp -a .aws/cli/alias ~/.aws/cli/alias
 
 # install vim-plug, a minimalist Vim plugin manager
 if test ! -e ~/.vim/autoload/plug.vim
