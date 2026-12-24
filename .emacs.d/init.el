@@ -531,6 +531,7 @@ With a prefix argument DRY-RUN, only show it."
   (add-hook 'glsl-mode-hook (lambda () (c-set-style "stroustrup"))))
 
 (use-package markdown-mode
+  :if (version<= "28.1" emacs-version)
   :config
   (add-hook
    'markdown-mode-hook
